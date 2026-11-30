@@ -38,6 +38,7 @@ description: "Proventeq365 is a tool for monitoring the Microsoft 365 environmen
 - [Notification](./09-notification/README.md)
 - [Archive](./10-archive/README.md)
 - [Exchange Monitoring](./11-exchange-monitoring/README.md)
+- [Getting Started with Proventeq 365 SaaS](./11-getting-started-with-proventeq-365-saas/README.md)
 - [Deployment Prerequisites](./12-deployment-prerequisites/README.md)
   - [Readiness Checklist](./12-deployment-prerequisites/01-readiness-checklist.md)
   - [Microsoft 365 Prerequisites](./12-deployment-prerequisites/02-microsoft-365-prerequisites.md)

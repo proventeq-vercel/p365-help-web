@@ -5,6 +5,8 @@ description: "Everything you need to prepare and run to deploy Proventeq365 into
 
 # Deployment Prerequisites
 
+> **Proventeq-hosted SaaS or trial?** Follow [Getting Started with Proventeq 365 SaaS](../11-getting-started-with-proventeq-365-saas/README.md) instead. You do not need to deploy the application into your own Azure environment.
+
 This guide describes how to prepare for and deploy Proventeq365 into your Microsoft 365 tenant and Azure subscription. The deployment is carried out by **your administrator** in three stages, using two PowerShell scripts and the Proventeq365 offer in Azure Marketplace. Nothing needs to be installed on your machine: both scripts run in **Azure Cloud Shell**.
 
 | Stage | What happens | Guide |

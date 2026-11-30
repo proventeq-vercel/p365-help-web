@@ -118,6 +118,9 @@ export function HomeView({ topSections, totalDocs }: HomeViewProps) {
         </p>
 
         <div className="mt-3.5 flex flex-wrap gap-2">
+          <Link className="hero-chip" href={`${DOCS_BASE}/getting-started-with-proventeq-365-saas`}>
+            <RocketIcon size={12} /> SaaS onboarding
+          </Link>
           <Link className="hero-chip" href={`${DOCS_BASE}/navigation-menu`}>
             <BoltIcon size={12} /> Quick start
           </Link>
