@@ -22,7 +22,7 @@ The main section of the page displays a list of all created workspaces. Each row
 - **Action** — Contains icons allowing users to Edit, Run, or Show Runs for the workspace:
   - **Run** — Immediately triggers discovery for the selected workspace.
   - **Edit** — Opens the workspace in edit mode.
-  - **Delete** — Deletes the selected workspace.
+
 
 Additional functionality is available at the bottom right of the list table:
 
